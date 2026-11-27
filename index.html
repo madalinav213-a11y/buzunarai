@@ -31,12 +31,19 @@
       border: none;
       border-radius: 12px;
     }
+    #rezultat {
+      margin-top: 20px;
+      padding: 16px;
+      background: white;
+      border-radius: 12px;
+      font-size: 18px;
+      display: none;
+    }
   </style>
 </head>
 <body>
   <h1>BuzunarAI</h1>
   <p>Scrie ce ai cheltuit azi:</p>
-  <textarea placeholder="ex: 45 lei cafea și sandviș, 120 taxi"></textarea>
-  <button>Analizează</button>
-</body>
-</html>
+  <textarea id="text" placeholder="ex: 45 lei cafea și sandviș, 120 taxi"></textarea>
+  <button onclick="analizeaza()">Analizează</button>
+  <div id="rezultat"></div>
